@@ -6,13 +6,14 @@
 # Maris Nartiss <maris.kde@gmail.com>, 2008.
 # Viesturs Zariņš <viesturs.zarins@mii.lu.lv>, 2009.
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kmouth\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 02:52+0000\n"
-"PO-Revision-Date: 2024-04-09 10:12+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-13 10:32+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -70,7 +71,7 @@ msgstr "Saglabāt &vēsturi kā..."
 #: kmouth.cpp:117 kmouth.cpp:118
 #, kde-format
 msgid "Saves the actual history as..."
-msgstr "Saglabā aktuālo vēsturi kā..."
+msgstr "Saglabā pašreizējo vēsturi kā..."
 
 #: kmouth.cpp:122
 #, kde-format
@@ -80,7 +81,7 @@ msgstr "&Drukāt vēsturi..."
 #: kmouth.cpp:125 kmouth.cpp:126
 #, kde-format
 msgid "Prints out the actual history"
-msgstr "Izdrukā aktuālo vēsturi"
+msgstr "Izdrukā pašreizējo vēsturi"
 
 #: kmouth.cpp:129 kmouth.cpp:130
 #, kde-format
@@ -100,7 +101,7 @@ msgid ""
 "the selected sentences in the history (if any) are placed on the clipboard."
 msgstr ""
 "Izgriež iezīmēto tekstu un ieliek starpliktuvē. Ja rediģēšanas laukā ir "
-"iezīmēts teksts, tas ir ielikts starpliktuvē. Citādi starpliktuvē iekopē "
+"iezīmēts teksts, tas tiek ievietots starpliktuvē. Citādi starpliktuvē iekopē "
 "iezīmētos teikumus no vēstures (ja tāda ir)."
 
 #: kmouth.cpp:140
@@ -117,7 +118,7 @@ msgid ""
 msgstr ""
 "Nokopē iezīmēto tekstu starpliktuvē. Ja rediģēšanas laukā ir iezīmēts "
 "teksts, programma to iekopē starpliktuvē. Pretējā gadījumā starpliktuvē "
-"iekopēt iezīmētos teikumus no vēstures (ja tāda ir)."
+"iekopē iezīmētos teikumus no vēstures (ja tāda ir)."
 
 #: kmouth.cpp:146 phrasebook/phrasebookdialog.cpp:286
 #, kde-format
@@ -150,7 +151,8 @@ msgid ""
 "are spoken."
 msgstr ""
 "Izrunā aktīvos teikumus. Programma izrunā ievades laukā esošo tekstu, ja "
-"tāds ir. Pārējos gadījumos izrunā atlasīto teikumu no vēstures (ja tāda ir)."
+"tāds ir. Pārējos gadījumos izrunā atlasītos teikumus no vēstures (ja tāda "
+"ir)."
 
 #: kmouth.cpp:160
 #, kde-format
@@ -170,7 +172,7 @@ msgstr "Ieslēdz/izslēdz frāžu grāmatas joslu"
 #: kmouth.cpp:177 kmouth.cpp:178
 #, kde-format
 msgid "Enables/disables the statusbar"
-msgstr "Ieslēdz/izslēdz frāžu statusa joslu"
+msgstr "Ieslēdz/izslēdz statusa joslu"
 
 #: kmouth.cpp:182
 #, kde-format
@@ -190,7 +192,7 @@ msgstr "&Izrunāt"
 #: kmouth.cpp:194 kmouth.cpp:196
 #, kde-format
 msgid "Speaks the currently selected phrases in the history"
-msgstr "Izrunā atlasīto vēstures frāzi"
+msgstr "Izrunā atlasītās vēstures frāzes"
 
 #: kmouth.cpp:200 phrasebook/phrasebookdialog.cpp:291
 #, kde-format
@@ -200,7 +202,7 @@ msgstr "&Dzēst"
 #: kmouth.cpp:202 kmouth.cpp:203
 #, kde-format
 msgid "Deletes the currently selected phrases from the history"
-msgstr "Dzēš atlasīto vēstures frāzi"
+msgstr "Dzēš atlasītās vēstures frāzes"
 
 #: kmouth.cpp:207
 #, kde-format
@@ -237,7 +239,7 @@ msgstr "Atlasa visus vēstures ierakstus"
 #: kmouth.cpp:226
 #, kde-format
 msgid "D&eselect All Entries"
-msgstr "N&eatlasīt nevienu ierakstu"
+msgstr "Noņ&emt atlasi visiem ierakstiem"
 
 #: kmouth.cpp:228 kmouth.cpp:229
 #, kde-format
@@ -324,7 +326,7 @@ msgstr "KMouth"
 #: main.cpp:39
 #, kde-format
 msgid "A type-and-say front end for speech synthesizers"
-msgstr "Rakstītā teksta izrunāšanas priekšpuses sistēma runas sintezatoriem"
+msgstr "Rakstīšanas un izrunāšanas priekšsistēma runas sintezatoriem"
 
 #: main.cpp:41
 #, kde-format
@@ -418,7 +420,7 @@ msgstr "Datne „%1“ jau pastāv. Vai vēlaties to pārrakstīt?"
 #: phrasebook/phrasebook.cpp:296 wordcompletion/wordcompletionwidget.cpp:212
 #, kde-format
 msgid "File Exists"
-msgstr "Datnes pastāv"
+msgstr "Datne pastāv"
 
 #: phrasebook/phrasebook.cpp:297 wordcompletion/wordcompletionwidget.cpp:213
 #, kde-format
@@ -455,7 +457,7 @@ msgid ""
 "Your chosen filename <i>%1</i> has the extension <i>.phrasebook</i>. Do you "
 "wish to save in phrasebook format?"
 msgstr ""
-"Jūs norādītās datnes nosaukuma <i>%1</i> paplašinājums ir <i>.phrasebook</"
+"Jūsu norādītās datnes nosaukuma <i>%1</i> paplašinājums ir <i>.phrasebook</"
 "i>. Vai vēlaties to saglabāt „phrasebook“ formātā?"
 
 #: phrasebook/phrasebook.cpp:337
@@ -492,7 +494,7 @@ msgstr "&Jauna frāze"
 #: phrasebook/phrasebookdialog.cpp:228 phrasebook/phrasebookdialog.cpp:229
 #, kde-format
 msgid "Adds a new phrase"
-msgstr "Pievienot jaunu frāzi"
+msgstr "Pievieno jaunu frāzi"
 
 #: phrasebook/phrasebookdialog.cpp:233
 #, kde-format
@@ -503,7 +505,7 @@ msgstr "Jauna frāžu &grāmata"
 #, kde-format
 msgid "Adds a new phrase book into which other books and phrases can be placed"
 msgstr ""
-"Pievieno jaunu frāžu grāmatu, kurā var ievietot citas grāmatas un frāzes."
+"Pievieno jaunu frāžu grāmatu, kurā var ievietot citas grāmatas un frāzes"
 
 #: phrasebook/phrasebookdialog.cpp:239 phrasebook/phrasebookdialog.cpp:240
 #, kde-format
@@ -583,8 +585,8 @@ msgid ""
 "<qt>There are unsaved changes.<br />Do you want to apply the changes before "
 "closing the \"phrase book\" window or discard the changes?</qt>"
 msgstr ""
-"<qt>Palikušas nesaglabātas izmaiņas.<br />Vai vēlaties tās pielietot pirms "
-"„frāžu grāmatas“ loga aizvēršanas vai izmest?</qt>"
+"<qt>Palikušas nesaglabātas izmaiņas.<br />Vai vēlaties tās lietot pirms "
+"„frāžu grāmatas“ loga aizvēršanas vai atmest?</qt>"
 
 #: phrasebook/phrasebookdialog.cpp:419
 #, kde-format
@@ -610,7 +612,8 @@ msgstr "Importēt frāžu grāmatu"
 #, kde-format
 msgid "Phrase Books (*.phrasebook);Plain Text Files (*.txt);All Files (*)"
 msgstr ""
-"Frāžu grāmatas (*.phrasebook);Vienkāršas teksta datnes (*.txt);All Files (*)"
+"Frāžu grāmatas (*.phrasebook);Vienkāršas teksta datnes (*.txt);Visas datnes "
+"(*)"
 
 #: phrasebook/phrasebookdialog.cpp:659 phraselist.cpp:505
 #, kde-format
@@ -618,7 +621,7 @@ msgid ""
 "There was an error loading file\n"
 "%1"
 msgstr ""
-"Gadījās kļūda datnes ielādē\n"
+"Ielādējot datni, radās kļūda\n"
 "%1"
 
 #: phrasebook/phrasebookdialog.cpp:670
@@ -637,7 +640,7 @@ msgid ""
 "There was an error saving file\n"
 "%1"
 msgstr ""
-"Gadījās kļūda datnes saglabāšanā\n"
+"Saglabājot datni, radās kļūda\n"
 "%1"
 
 #. i18n: ectx: property (title), widget (QGroupBox, phrasebox)
@@ -673,7 +676,7 @@ msgid ""
 "If you select this option then the selected phrase will not be reachable by "
 "a keyboard shortcut."
 msgstr ""
-"Ieslēdzot šo iespēju, atlasīto frāzi nebūs iespējams sasniegt izmantojot "
+"Ieslēdzot šo iespēju, atlasīto frāzi nebūs iespējams sasniegt, izmantojot "
 "tastatūras saīsni."
 
 #. i18n: ectx: property (text), widget (QRadioButton, noKey)
@@ -690,8 +693,8 @@ msgid ""
 "keyboard shortcut. You can change the shortcut with the button next to this "
 "option."
 msgstr ""
-"Ieslēdzot šo iespēju, atlasīto frāzi būs iespējams sasniegt tikai ar "
-"tastatūras saīsni. Saīsni varat mainīt ar blakus atrodošos pogu."
+"Ieslēdzot šo iespēju, atlasīto frāzi būs iespējams sasniegt ar tastatūras "
+"saīsni. Saīsni varat mainīt ar blakus esošo pogu."
 
 #. i18n: ectx: property (text), widget (QRadioButton, customKey)
 #: phrasebook/phrasebookdialog.ui:65
@@ -730,7 +733,7 @@ msgid ""
 "Into this edit field you can type a phrase. Click on the speak button in "
 "order to speak the entered phrase."
 msgstr ""
-"Šajā laukā varat ievadīt frāzi. Lai izrunātu izvadīto, nospiediet "
+"Šajā laukā varat ievadīt frāzi. Lai izrunātu ievadīto, nospiediet "
 "izrunāšanas pogu."
 
 #: phraselist.cpp:477
@@ -793,7 +796,7 @@ msgid ""
 "This combo box specifies whether the phrase book is automatically saved when "
 "the edit window is closed."
 msgstr ""
-"Šis izvēles lauks ļauj norādīt vai, aizverot logu, automātiski saglabāt "
+"Šis izvēles lauks ļauj norādīt, vai, aizverot logu, automātiski saglabāt "
 "frāžu grāmatu."
 
 #. i18n: ectx: property (text), widget (QLabel, closeLabel)
@@ -812,7 +815,7 @@ msgstr "Saglabāt frāžu grāmatu"
 #: preferencesui.ui:119
 #, kde-format
 msgid "Discard Changes"
-msgstr "Izmest izmaiņas"
+msgstr "Atmest izmaiņas"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, closeCombo)
 #: preferencesui.ui:124
@@ -915,7 +918,7 @@ msgid ""
 "If you select this check box the words are spell-checked before they are "
 "inserted into the new dictionary."
 msgstr ""
-"Ieslēdzot šo iespēju,notiks visu vārdu pareizrakstības pārbaude pirms "
+"Ieslēdzot šo iespēju, notiks visu vārdu pareizrakstības pārbaude pirms "
 "ievietošanas jaunajā vārdnīcā."
 
 #. i18n: ectx: property (text), widget (QCheckBox, spellCheckBox)
@@ -923,7 +926,7 @@ msgstr ""
 #: wordcompletion/kdedocsourceui.ui:25
 #, kde-format
 msgid "C&ompare to OpenOffice.org dictionary:"
-msgstr "Sa&līdzināt ar „OpenOffice.org“ vārdnīcu."
+msgstr "Sa&līdzināt ar „OpenOffice.org“ vārdnīcu:"
 
 #. i18n: ectx: property (whatsThis), widget (QLabel, encodingLabel)
 #. i18n: ectx: property (whatsThis), widget (KComboBox, encodingCombo)
@@ -968,8 +971,8 @@ msgid ""
 "With this input field you select the OpenOffice.org directory that will be "
 "used to spellcheck the words of the new dictionary."
 msgstr ""
-"Šajā ievades laukā jānorāda „OpenOffice.org“ vārdnīcas datne, kuru izmantot "
-"pareizrakstības pārbaudei."
+"Šajā ievades laukā norādiet „OpenOffice.org“ mapi, ko izmantot jaunās "
+"vārdnīcas vārdu pareizrakstības pārbaudei."
 
 #. i18n: ectx: property (whatsThis), widget (QLabel, languageLabel)
 #: wordcompletion/creationsourcedetailsui.ui:136
@@ -1034,9 +1037,9 @@ msgid ""
 "the occurrences of each word."
 msgstr ""
 "Atzīmējot šo lauciņu, programma izveidos jaunu vārdnīcu, ielādējot datni. "
-"Jūs varat izvēlēties vai nu XML datni, vai arī standarta teksta datni, kas "
-"satur vārdus. Ja izvēlēsieties teksta vai XML datni, atsevišķu vārdu biežums "
-"tiks aprēķināts, saskaitot to parādīšanās biežumu datnē."
+"Varat izvēlēties XML datni, standarta teksta datni vai datni, kas satur "
+"vārdu pabeigšanas vārdnīcu. Ja izvēlēsieties teksta vai XML datni, atsevišķu "
+"vārdu biežums tiks aprēķināts, saskaitot to parādīšanās biežumu datnē."
 
 #. i18n: ectx: property (text), widget (QRadioButton, kdeDocButton)
 #: wordcompletion/creationsourceui.ui:71
@@ -1053,8 +1056,8 @@ msgid ""
 "counting the occurrences of each word."
 msgstr ""
 "Atzīmējot šo lauciņu, programma izveidos jaunu vārdnīcu no KDE "
-"dokumentācijas. Katra vārda biežums ir aprēķināms, saskaitot to parādīšanās "
-"biežumu dokumentācijā."
+"dokumentācijas. Katra vārda biežums tiek aprēķināts, saskaitot to "
+"parādīšanās biežumu dokumentācijā."
 
 #. i18n: ectx: property (text), widget (QRadioButton, directoryButton)
 #: wordcompletion/creationsourceui.ui:95
@@ -1086,7 +1089,7 @@ msgid ""
 "KMouth automatically adds newly typed words to the dictionaries it will "
 "learn your vocabulary with the time."
 msgstr ""
-"Iezīmējot šo lauciņu, programma izveidos tukšu vārdnīcu. „KMouth“ "
+"Atzīmējot šo lauciņu, programma izveidos tukšu vārdnīcu. „KMouth“ "
 "automātiski pievienos vārdnīcai visus ievadītos jaunos vārdus un tādējādi ar "
 "laiku vārdnīca aizpildīsies."
 
@@ -1115,12 +1118,13 @@ msgstr "&Mape:"
 msgid ""
 "With this input field you specify which directory you want to load for "
 "creating the new dictionary."
-msgstr "Šajā ievades laukā norāda, kuru vārdnīcu ielādēt jaunajā vārdnīcā."
+msgstr ""
+"Šajā ievades laukā norādiet mapi, kuru ielādēt jaunās vārdnīcas izveidei."
 
 #: wordcompletion/dictionarycreationwizard.cpp:164
 #, kde-format
 msgid "Merge result"
-msgstr "Apvienot rezultātu"
+msgstr "Apvienošanas rezultāts"
 
 #: wordcompletion/dictionarycreationwizard.cpp:166
 #, kde-format
@@ -1137,7 +1141,7 @@ msgstr "KDE dokumentācija"
 #, kde-format
 msgctxt "Default dictionary"
 msgid "Default"
-msgstr "Noklusētais"
+msgstr "Noklusējuma"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, spellCheckBox)
 #: wordcompletion/kdedocsourceui.ui:22
@@ -1309,7 +1313,7 @@ msgstr "Analizē datni..."
 #: wordcompletion/wordlist.cpp:272
 #, kde-format
 msgid "Parsing directory..."
-msgstr "Analizē vārdnīcu..."
+msgstr "Analizē mapi..."
 
 #: wordcompletion/wordlist.cpp:456
 #, kde-format
