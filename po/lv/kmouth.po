@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: kmouth\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 02:52+0000\n"
-"PO-Revision-Date: 2026-12-13 10:32+0200\n"
+"PO-Revision-Date: 2026-12-16 10:15+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -386,7 +386,7 @@ msgstr "&Teksta izrunāšana"
 #: optionsdialog.cpp:138 optionsdialog.cpp:139
 #, kde-format
 msgid "General Options"
-msgstr "Pamata iestatījumi"
+msgstr "Vispārīgie iestatījumi"
 
 #: phrasebook/initialphrasebookwidget.cpp:45
 #, kde-format
