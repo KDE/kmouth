@@ -42,7 +42,6 @@ find_package(Qt6 ${QT_REQUIRED_VERSION} REQUIRED COMPONENTS
 )
 
 find_package(KF6 ${KF_MIN_VERSION} REQUIRED COMPONENTS
-    Crash
     Completion
     Config
     ConfigWidgets
@@ -112,7 +111,6 @@ ki18n_wrap_ui(kmouth
 target_link_libraries(kmouth
                       KF6::Completion
                       KF6::ConfigCore
-                      KF6::Crash
                       KF6::KIOCore
                       KF6::KIOWidgets
                       KF6::I18n
