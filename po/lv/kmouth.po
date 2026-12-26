@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: kmouth\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 02:52+0000\n"
-"PO-Revision-Date: 2026-12-16 10:15+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -86,7 +86,7 @@ msgstr "Izdrukā pašreizējo vēsturi"
 #: kmouth.cpp:129 kmouth.cpp:130
 #, kde-format
 msgid "Quits the application"
-msgstr "Iziet no programmas"
+msgstr "Iziet no lietotnes"
 
 #: kmouth.cpp:134
 #, kde-format
@@ -1321,9 +1321,6 @@ msgid "Performing spell check..."
 msgstr "Veic pareizrakstības pārbaudi..."
 
 #, fuzzy
-#~| msgid ""
-#~| "Your chosen filename <i>%1</i> has a different extension than <i>."
-#~| "phrasebook</i>. Do you wish to add <i>.phrasebook</i> to the filename?"
 #~ msgid ""
 #~ "Your chosen filename <i>%1</i> has a different extension than <i>."
 #~ "phrasebook</i>. "
@@ -1332,9 +1329,6 @@ msgstr "Veic pareizrakstības pārbaudi..."
 #~ "i>. Vai vēlaties pievievienot nosaukumam <i>.phrasebook</i> paplašinājumu?"
 
 #, fuzzy
-#~| msgid ""
-#~| "Your chosen filename <i>%1</i> has the extension <i>.phrasebook</i>. Do "
-#~| "you wish to save in phrasebook format?"
 #~ msgid ""
 #~ "Your chosen filename <i>%1</i> has the extension <i>.phrasebook</i>. "
 #~ msgstr ""
@@ -1357,11 +1351,6 @@ msgstr "Veic pareizrakstības pārbaudi..."
 #~ msgstr "Latin1"
 
 #, fuzzy
-#~| msgid ""
-#~| "This check box specifies KMouth tries to use the KTTSD speech service "
-#~| "prior to calling the speech synthesizer directly. The KTTSD speech "
-#~| "service is a KDE daemon which gives KDE applications a standardized "
-#~| "interface for speech synthesis and is currently developed in CVS."
 #~ msgid ""
 #~ "<html><head/><body><p>This check box specifies KMouth tries to use the "
 #~ "system speech service prior to calling the speech synthesizer directly. "
@@ -1374,12 +1363,10 @@ msgstr "Veic pareizrakstības pārbaudi..."
 #~ "izstrādes stadijas."
 
 #, fuzzy
-#~| msgid "KMouth"
 #~ msgid "kmouth"
 #~ msgstr "KMouth"
 
 #, fuzzy
-#~| msgid "KTTSD Speech Service"
 #~ msgid "Jovie Speech Service"
 #~ msgstr "KTTSD runas serviss"
 
@@ -1387,7 +1374,6 @@ msgstr "Veic pareizrakstības pārbaudi..."
 #~ msgstr "KDE teksta izrunāšanas dēmona konfigurācija"
 
 #, fuzzy
-#~| msgid "&Use KTTSD speech service if possible"
 #~ msgid "&Use Jovie speech service if possible"
 #~ msgstr "&Kad pieejams, lietot KTTSD runas servisu"
 
