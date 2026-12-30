@@ -17,7 +17,7 @@ msgstr ""
 "Project-Id-Version: kdeaccessibility-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 02:52+0000\n"
-"PO-Revision-Date: 2026-11-23 18:00+0300\n"
+"PO-Revision-Date: 2026-12-29 23:48+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -25,7 +25,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -40,7 +40,7 @@ msgstr "tulliana@gmail.com, emir_sari@icloud.com"
 #: configwizard.cpp:38
 #, kde-format
 msgid "Initial Configuration - KMouth"
-msgstr "İlk Yapılandırma — K Ağız"
+msgstr "İlk Yapılandırma — KMouth"
 
 #: configwizard.cpp:61
 #, kde-format
@@ -180,7 +180,7 @@ msgstr "Durum çubuğu açar/kapatır"
 #: kmouth.cpp:182
 #, kde-format
 msgid "&Configure KMouth..."
-msgstr "K Ağız’ı &Yapılandır…"
+msgstr "KMouth’u &Yapılandır…"
 
 #: kmouth.cpp:184 kmouth.cpp:185
 #, kde-format
@@ -313,7 +313,7 @@ msgstr "Dü&zenle"
 #: kmouthui.rc:15
 #, kde-format
 msgid "&Phrase Books"
-msgstr "&Konuşma Kılavuzları"
+msgstr "&Söz Kitapları"
 
 #. i18n: ectx: Menu (settings)
 #: kmouthui.rc:18
@@ -324,7 +324,7 @@ msgstr "Ayar&lar"
 #: main.cpp:37
 #, kde-format
 msgid "KMouth"
-msgstr "K Ağız"
+msgstr "KMouth"
 
 #: main.cpp:39
 #, kde-format
@@ -364,7 +364,7 @@ msgstr "Olaf Schmidt"
 #: main.cpp:47
 #, kde-format
 msgid "Tips, extended phrase books"
-msgstr "İpuçları"
+msgstr "İpuçları, genişletilmiş söz kitapları"
 
 #: main.cpp:53
 #, kde-format
@@ -565,14 +565,14 @@ msgstr "Seçili girdiyi söz kitabından panoya kopyalar"
 #: phrasebook/phrasebookdialog.cpp:293 phrasebook/phrasebookdialog.cpp:294
 #, kde-format
 msgid "Deletes the selected entries from the phrase book"
-msgstr "Seçili girdiyi söz kitabından siler"
+msgstr "Seçili girdileri söz kitabından siler"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel)
 #: phrasebook/phrasebookdialog.cpp:364 phrasebook/phrasebookdialog.cpp:378
 #: phrasebook/phrasebookdialog.ui:82
 #, kde-format
 msgid "Text of the &phrase:"
-msgstr "&Tümce metni:"
+msgstr "Söz &metni:"
 
 #: phrasebook/phrasebookdialog.cpp:396
 #, kde-format
@@ -677,7 +677,7 @@ msgid ""
 "If you select this option then the selected phrase will not be reachable by "
 "a keyboard shortcut."
 msgstr ""
-"Bu seçeneği seçerseniz seçili söz bir klavye kısayolu ile ulaşılamaz hale "
+"Bu seçeneği seçerseniz seçili söz bir klavye kısayolu ile ulaşılamaz hâle "
 "gelir."
 
 #. i18n: ectx: property (text), widget (QRadioButton, noKey)
@@ -694,7 +694,7 @@ msgid ""
 "keyboard shortcut. You can change the shortcut with the button next to this "
 "option."
 msgstr ""
-"Bu seçeneği seçerseniz seçili söz bir klavye kısayolu ile ulaşılabilir hale "
+"Bu seçeneği seçerseniz seçili söz bir klavye kısayolu ile ulaşılabilir hâle "
 "gelir. Bu seçeneğin yanındaki düğme ile kısayolu değiştirebilirsiniz."
 
 #. i18n: ectx: property (text), widget (QRadioButton, customKey)
@@ -707,7 +707,7 @@ msgstr "Ö&zel"
 #: phrasebook/phrasebookdialog.ui:72
 #, kde-format
 msgid "Shortcut for the phrase:"
-msgstr "Tümceye kısayol:"
+msgstr "Söz için kısayol:"
 
 #. i18n: ectx: property (whatsThis), widget (QTreeView, treeView)
 #: phrasebook/phrasebookdialog.ui:98
@@ -803,7 +803,7 @@ msgstr ""
 #: preferencesui.ui:100
 #, kde-format
 msgid "Closing the phrase &book edit window:"
-msgstr "Söz kita&bı düzenleme penceresini kapatmak:"
+msgstr "Söz kita&bı düzenleme penceresi kapatılırken:"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, closeCombo)
 #: preferencesui.ui:114
@@ -866,7 +866,7 @@ msgid ""
 "%% -- a percent sign"
 msgstr ""
 "Bu alan konuşma metinleri ve parametrelerinde kullanılan komutları belirler. "
-"K Ağız, aşağıdaki yer tutucuları anlayabilir:\n"
+"KMouth, aşağıdaki yer tutucuları anlayabilir:\n"
 "%t — konuşulacak metin\n"
 "%f — metin içeren dosyanın adı\n"
 "%l — dil kodu\n"
@@ -885,7 +885,7 @@ msgid ""
 "This check box specifies whether the text is sent as standard input to the "
 "speech synthesizer."
 msgstr ""
-"Bu seçim kutusu metinin konuşma sentezleyicisine standart girdi olarak "
+"Bu seçim kutusu metnin konuşma sentezleyicisine standart girdi olarak "
 "gönderilip gönderilmeyeceğini belirler."
 
 #. i18n: ectx: property (text), widget (QCheckBox, stdInButton)
@@ -1004,14 +1004,14 @@ msgid ""
 "If you select this box a new dictionary is created by either loading a "
 "dictionary file or by counting the individual words in a text."
 msgstr ""
-"Bu kutuyu seçerseniz sözlük dosyası yükelemektense veya metindeki sözcükleri "
+"Bu kutuyu seçerseniz sözlük dosyası yüklemektense veya metindeki sözcükleri "
 "saymaktansa yeni bir dosya oluşturulur."
 
 #. i18n: ectx: property (text), widget (QRadioButton, mergeButton)
 #: wordcompletion/creationsourceui.ui:29
 #, kde-format
 msgid "&Merge dictionaries"
-msgstr "Söz&lükleri birleştirir"
+msgstr "Söz&lükleri birleştir"
 
 #. i18n: ectx: property (whatsThis), widget (QRadioButton, mergeButton)
 #: wordcompletion/creationsourceui.ui:32
@@ -1094,7 +1094,7 @@ msgid ""
 "learn your vocabulary with the time."
 msgstr ""
 "Eğer bu kutuyu seçerseniz içinde girdi olmayan boş bir sözlük "
-"oluşturulacaktır. K Ağız, yeni yazdığınız sözcükleri kendiliğinden bu "
+"oluşturulacaktır. KMouth, yeni yazdığınız sözcükleri kendiliğinden bu "
 "sözlüğe ekleyecektir, böylece söz dağarcığınızı zamanla öğrenecektir."
 
 #: wordcompletion/dictionarycreationwizard.cpp:64
@@ -1166,8 +1166,8 @@ msgid ""
 "creating the new dictionary. KMouth will only parse documentation files of "
 "this language."
 msgstr ""
-"Bu çoklu kutu ile yani sözlük oluşturulurken hangi kurulu dili "
-"kullanacağınızı seçebilirsiniz. K Ağız, yalnızca bu dilin belge dosyalarını "
+"Bu çoklu kutu ile yeni sözlük oluşturulurken hangi kurulu dili "
+"kullanacağınızı seçebilirsiniz. KMouth, yalnızca bu dilin belge dosyalarını "
 "ayrıştıracaktır."
 
 #. i18n: ectx: property (title), widget (QGroupBox, selectedDictionaryDetails)
@@ -1269,7 +1269,7 @@ msgid ""
 "order to select the dictionary that actually gets used for the word "
 "completion."
 msgstr ""
-"Bu liste sözcük tamamlama için kullanılabilinecek sözlükleri içerir. K Ağız "
+"Bu liste sözcük tamamlama için kullanılabilecek sözlükleri içerir. KMouth, "
 "ana pencerede liste eğer birden fazla sözlük içeriyorsa metin alanının "
 "yanında birçoklu kutu gösterecektir. Hangi sözlüğü sözcük tamamlama için "
 "kullanmak istiyorsanız buradan seçebilirsiniz."
